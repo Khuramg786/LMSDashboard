@@ -1,26 +1,31 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
 import path from 'node:path'
 import autoprefixer from 'autoprefixer'
 
 export default defineConfig(() => {
   return {
     Courses: './',
+
     build: {
       outDir: 'build',
     },
+
     css: {
       postcss: {
         plugins: [
-          autoprefixer({}), // add options if needed
+          autoprefixer({}),
         ],
       },
     },
+
     esbuild: {
       loader: 'jsx',
       include: /src\/.*\.jsx?$/,
       exclude: [],
     },
+
     optimizeDeps: {
       force: true,
       esbuildOptions: {
@@ -29,7 +34,12 @@ export default defineConfig(() => {
         },
       },
     },
-    plugins: [react()],
+
+    plugins: [
+      react(),
+      tailwindcss(),
+    ],
+
     resolve: {
       alias: [
         {
@@ -39,11 +49,10 @@ export default defineConfig(() => {
       ],
       extensions: ['.mjs', '.js', '.ts', '.jsx', '.tsx', '.json', '.scss'],
     },
+
     server: {
       port: 3000,
-      proxy: {
-        // https://vitejs.dev/config/server-options.html
-      },
+      proxy: {},
     },
   }
 })

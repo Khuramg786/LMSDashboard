@@ -12,6 +12,8 @@ import {
   cilPuzzle,
   cilSpeedometer,
   cilStar,
+  cilBriefcase,
+  cilPeople,
 } from '@coreui/icons'
 import { CNavGroup, CNavItem, CNavTitle } from '@coreui/react'
 
@@ -114,6 +116,40 @@ const _nav = [
      
     ],
   },
+  {
+  component: CNavGroup,
+  name: 'Jobs Management',
+  icon: <CIcon icon={cilBriefcase} customClassName="nav-icon" />,
+  items: [
+    {
+      component: CNavItem,
+      name: 'Add Job',
+      to: '/jobs/addjobs',
+    },
+    {
+      component: CNavItem,
+      name: 'Manage Jobs',
+      to: '/jobs/getjobs',
+    },
+  ],
+},
+{
+  component: CNavGroup,
+  name: 'Employees Management',
+  icon: <CIcon icon={cilPeople} customClassName="nav-icon" />,
+  items: [
+    {
+      component: CNavItem,
+      name: 'Add Employee',
+      to: '/employees/addemployees',
+    },
+    {
+      component: CNavItem,
+      name: 'Manage Employees & Requests',
+      to: '/employees/getemployees',
+    },
+  ],
+},
   {
     component: CNavItem,
     name: 'Charts',

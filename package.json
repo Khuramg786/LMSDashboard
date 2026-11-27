@@ -27,12 +27,14 @@
     "@coreui/utils": "^2.0.2",
     "@hello-pangea/dnd": "^18.0.1",
     "@popperjs/core": "^2.11.8",
+    "@tailwindcss/vite": "^4.3.5",
     "axios": "^1.8.3",
     "bootstrap": "^5.3.3",
     "chart.js": "^4.4.3",
     "classnames": "^2.5.1",
     "core-js": "^3.37.1",
     "html-truncate": "^1.2.2",
+    "lucide-react": "^1.76.0",
     "prop-types": "^15.8.1",
     "react": "^18.3.1",
     "react-bootstrap": "^2.10.9",
@@ -44,7 +46,8 @@
     "react-toastify": "^11.0.5",
     "redux": "5.0.1",
     "simplebar-react": "^3.2.5",
-    "slick-carousel": "^1.8.1"
+    "slick-carousel": "^1.8.1",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.1",
